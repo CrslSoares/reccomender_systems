@@ -1,0 +1,41 @@
+hotel_id,name,sea,city,pool,family,business,stars,price,description
+H1,Les Mouettes,1,0,1,1,0,3,154,hotel family pool near the beach quiet
+H2,Le Corail,0,1,0,0,1,4,161,hotel business in the city center quiet
+H3,La Plage,1,0,0,1,0,2,88,hotel family near the beach
+H4,Hotel Horizon,0,1,0,1,1,3,119,hotel family business in the city center
+H5,Villa Central,1,0,0,1,0,3,146,hotel family near the beach quiet
+H6,Residence Panorama,0,1,0,1,1,4,157,hotel family business in the city center
+H7,Grand Dunes,1,0,1,1,0,2,92,hotel family pool near the beach
+H8,Petit Pins,0,1,0,0,1,3,139,hotel business in the city center quiet
+H9,Les Phare,1,0,1,1,0,3,157,hotel family pool near the beach
+H10,Le Lagon,0,1,0,0,0,3,123,hotel in the city center
+H11,La Jardin,0,1,0,0,1,4,144,hotel business in the city center
+H12,Hotel Rivage,0,1,0,0,1,5,184,hotel business in the city center
+H13,Villa Palmier,1,0,1,1,0,3,135,hotel family pool near the beach quiet
+H14,Residence Cedres,0,1,0,0,1,4,167,hotel business in the city center
+H15,Grand Opera,1,0,0,1,0,2,101,hotel family near the beach quiet
+H16,Petit Gare,0,1,0,1,1,3,155,hotel family business in the city center quiet
+H17,Les Forum,0,1,1,0,1,2,128,hotel business pool in the city center
+H18,Le Capitole,1,0,1,1,0,3,142,hotel family pool near the beach
+H19,La Bastide,0,1,0,0,1,5,156,hotel business in the city center quiet
+H20,Hotel Falaise,0,1,0,1,0,3,109,hotel family in the city center
+H21,Villa Marina,1,0,1,0,0,2,124,hotel pool near the beach
+H22,Residence Oasis,1,0,0,1,0,2,128,hotel family near the beach
+H23,Grand Soleil,1,0,0,0,0,5,203,hotel near the beach
+H24,Petit Vigie,0,1,0,1,1,4,131,hotel family business in the city center quiet
+H25,Les Mouettes 24,1,0,0,1,0,3,109,hotel family near the beach quiet
+H26,Le Corail 25,1,0,1,1,0,3,153,hotel family pool near the beach
+H27,La Plage 26,1,0,0,0,1,5,159,hotel business near the beach
+H28,Hotel Horizon 27,0,1,0,0,1,5,190,hotel business in the city center
+H29,Villa Central 28,1,0,0,1,0,3,161,hotel family near the beach quiet
+H30,Residence Panorama 29,0,1,0,0,1,2,133,hotel business in the city center
+H31,Grand Dunes 30,1,0,0,1,0,3,169,hotel family near the beach
+H32,Petit Pins 31,1,0,0,1,0,2,134,hotel family near the beach
+H33,Les Phare 32,0,1,0,0,1,3,167,hotel business in the city center quiet
+H34,Le Lagon 33,1,0,1,1,0,3,148,hotel family pool near the beach
+H35,La Jardin 34,1,0,1,1,0,4,193,hotel family pool near the beach
+H36,Hotel Rivage 35,1,0,0,1,1,2,117,hotel family business near the beach
+H37,Villa Palmier 36,0,1,0,0,1,2,124,hotel business in the city center
+H38,Residence Cedres 37,0,1,1,0,1,3,142,hotel business pool in the city center
+H39,Grand Opera 38,1,0,1,1,0,4,183,hotel family pool near the beach
+H40,Petit Gare 39,0,1,0,0,1,5,186,hotel business in the city center quiet
